@@ -34,7 +34,7 @@
 
 ###
 
-<p align="left">I'm am Senior CSE - AI student @Amrita Vishwa Vidyapeetam, Amritapuri.<br><br><br><br>I code 🧑‍💻</p>
+<p align="left">I'm a Senior CSE - AI student @Amrita Vishwa Vidyapeetam, Amritapuri.<br><br><br><br>I code 🧑‍💻</p>
 
 ###
 
